@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic[email]
+python-multipart
+pwdlib[argon2]
+PyJWT[crypto]
+cryptography
+pymongo
+redis
+python-dotenv
+pyotp
+qrcode[pil]
+pytest
+httpx
+mongomock
+fakeredis[lua]
